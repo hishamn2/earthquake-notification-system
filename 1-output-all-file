@@ -1,0 +1,25 @@
+Tom is added to the watcher-list
+
+Jane is added to the watcher-list
+
+Taylor is added to the watcher-list
+
+John is added to the watcher-list
+
+Henry is added to the watcher-list
+
+Earthquake 4km East of San Francisco, CA is inserted into the earthquake-list
+Earthquake 4km East of San Francisco, CA is close to Tom
+Earthquake 4km East of San Francisco, CA is close to Taylor
+Earthquake 4km East of San Francisco, CA is close to John
+Earthquake 4km East of San Francisco, CA is close to Henry
+
+Taylor is removed from the watcher-list
+
+Largest earthquake in the past 6 hours:
+Magnitude 3.971428571428571 at 4km East of San Francisco, CA
+
+Earthquake 21km SE of Mammoth Lakes, California is inserted into the earthquake-list
+Earthquake 21km SE of Mammoth Lakes, California is close to Tom
+Earthquake 21km SE of Mammoth Lakes, California is close to John
+Earthquake 21km SE of Mammoth Lakes, California is close to Henry

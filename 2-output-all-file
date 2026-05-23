@@ -1,0 +1,67 @@
+Gale is added to the watcher-list
+
+No record on list
+
+Earthquake 12km East of Nagoya is inserted into the earthquake-list
+
+Mary is added to the watcher-list
+
+Keith is added to the watcher-list
+
+Earthquake 13km East of Nagoya is inserted into the earthquake-list
+Earthquake 13km East of Nagoya is close to Mary
+Earthquake 13km East of Nagoya is close to Keith
+
+Henry is added to the watcher-list
+
+Keith is removed from the watcher-list
+
+Largest earthquake in the past 6 hours:
+Magnitude 3.717142548579 at 12km East of Nagoya
+
+Yang is added to the watcher-list
+
+Earthquake 13km East of Nagoya is inserted into the earthquake-list
+Earthquake 13km East of Nagoya is close to Mary
+Earthquake 13km East of Nagoya is close to Henry
+Earthquake 13km East of Nagoya is close to Yang
+
+Largest earthquake in the past 6 hours:
+Magnitude 2.784859746569 at 13km East of Nagoya
+
+Tom is added to the watcher-list
+
+Ed is added to the watcher-list
+
+Carol is added to the watcher-list
+
+Pong is added to the watcher-list
+
+Earthquake 80km WNW of Warsaw is inserted into the earthquake-list
+Earthquake 80km WNW of Warsaw is close to Carol
+Earthquake 80km WNW of Warsaw is close to Pong
+
+Carol is removed from the watcher-list
+
+Earthquake 16km ESE of Bydgoszcz is inserted into the earthquake-list
+Earthquake 16km ESE of Bydgoszcz is close to Pong
+
+Largest earthquake in the past 6 hours:
+Magnitude 2.157123593954 at 80km WNW of Warsaw
+
+Earthquake 16km S of Akureyri is inserted into the earthquake-list
+Earthquake 16km S of Akureyri is close to Gale
+Earthquake 16km S of Akureyri is close to Tom
+Earthquake 16km S of Akureyri is close to Ed
+Earthquake 16km S of Akureyri is close to Pong
+
+Largest earthquake in the past 6 hours:
+Magnitude 3.413194583373 at 16km S of Akureyri
+
+Gale is removed from the watcher-list
+
+Tom is removed from the watcher-list
+
+No record on list
+
+Earthquake 16km SW of Rabat is inserted into the earthquake-list
